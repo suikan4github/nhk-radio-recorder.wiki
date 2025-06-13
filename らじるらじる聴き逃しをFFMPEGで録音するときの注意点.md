@@ -6,7 +6,7 @@ URLとファイルの書き換えが面倒なら以下のコードを実行
 ```sh
 ffmpeg -http_seekable 0 -i ${M3U8_URL} -c copy ${M4A_FILE}
 ```
-URLは例えばいかかから。
+URLは例えば以下かから。
 - [まいにち中国語聴き逃し](https://www.nhk.or.jp/radio-api/app/v1/web/ondemand/series?site_id=983PKQPYN7&corner_site_id=01)
 - [カルチャーラジオ 漢詩を読む](https://www.nhk.or.jp/radio-api/app/v1/web/ondemand/series?site_id=YVW32ZL75Z&corner_site_id=01)
 他の番組については[らじるらじる聴き逃し新着JSON](https://www.nhk.or.jp/radio-api/app/v1/web/ondemand/corners/new_arrivals)を参照。
